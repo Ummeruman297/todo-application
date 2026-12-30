@@ -1,4 +1,3 @@
-
 # My Daily Tasks - Todo Application
 
 ## Project Description
@@ -30,5 +29,7 @@ It helps users organize and track their daily tasks.
 ## Project Structure
 todo-application/
 - index.html
-- css/style.css
+- css/style.cssgit branch -M main
+git remote add origin YOUR_GITHUB_REPOSITORY_URL
+git push -u origin main
 - README.md
